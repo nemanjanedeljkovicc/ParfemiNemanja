@@ -18,4 +18,14 @@ class ReadOnlyDemoTest extends TestCase
         $this->post('/login')->assertForbidden();
         $this->get('/login')->assertOk();
     }
+
+    public function test_assets_use_https_behind_the_render_proxy(): void
+    {
+        $this->seed(ShowcaseSeeder::class);
+
+        $this->withHeader('X-Forwarded-Proto', 'https')
+            ->get('/')
+            ->assertOk()
+            ->assertSee('https://localhost/assets/css/style.css');
+    }
 }
