@@ -211,6 +211,7 @@ Repozitorijum sadrzi `render.yaml` i Docker konfiguraciju za besplatni Laravel d
 3. Otvori Render URL servisa i koristi ga kao link u LinkedIn profilu.
 
 Demo omogucava pregled proizvoda, ali blokira sve izmene i slanje formulara. Ne sadrzi testne korisnicke ili admin naloge. Besplatni servis moze da se uspava kada nema poseta, a njegova lokalna baza nije trajno skladiste; namenjen je samo za prezentaciju, ne za stvarne porudzbine.
+Demo kontejner normalizuje Render-ov generisani `APP_KEY` u validan Laravel kljuc pri svakom pokretanju, a aplikacione greske se salju u Render logs.
 
 ## Ceste greske
 
