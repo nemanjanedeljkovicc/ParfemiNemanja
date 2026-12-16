@@ -173,7 +173,7 @@ class PerfumeSeeder extends Seeder
             ],
             [
                 'name'=>'Saint Lauren male',
-                'picture'=>'saintlauren.jpg',
+                'picture'=>'saintLauren.jpg',
                 'price'=>140.00,
                 'discount_price'=>115.00,
                 'rating'=>5,

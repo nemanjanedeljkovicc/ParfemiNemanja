@@ -202,6 +202,16 @@ Dokumentacija je dostupna kroz aplikaciju putem fajla:
 
 - `public/documentation.pdf`
 
+## 15. Javni demo na Render-u
+
+Repozitorijum sadrzi `render.yaml` i Docker konfiguraciju za besplatni Laravel demo. Na Render-u:
+
+1. Izaberi **New > Blueprint** i povezi GitHub repozitorijum `ParfemiNemanja`.
+2. Potvrdi kreiranje servisa iz `render.yaml` i sacekaj da se zavrsi deploy.
+3. Otvori Render URL servisa i koristi ga kao link u LinkedIn profilu.
+
+Demo omogucava pregled proizvoda, ali blokira sve izmene i slanje formulara. Ne sadrzi testne korisnicke ili admin naloge. Besplatni servis moze da se uspava kada nema poseta, a njegova lokalna baza nije trajno skladiste; namenjen je samo za prezentaciju, ne za stvarne porudzbine.
+
 ## Ceste greske
 
 - `Class ... not found`: pokreni `composer dump-autoload`
